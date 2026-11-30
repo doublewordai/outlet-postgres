@@ -1695,8 +1695,7 @@ dependencies = [
 [[package]]
 name = "sqlx-pool-router"
 version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0e9b977ec33ab01a8c211001e3e72b5d5a4ef95ef0c16cbf661de859c2c66ba3"
+source = "git+https://github.com/doublewordai/sqlx-pool-router?rev=5b2878607bf4dd40d88fa041628a6a4e33356c81#5b2878607bf4dd40d88fa041628a6a4e33356c81"
 dependencies = [
  "sqlx",
 ]

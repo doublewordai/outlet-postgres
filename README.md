@@ -14,7 +14,8 @@ Add this to your `Cargo.toml`:
 ```toml
 [dependencies]
 outlet = "0.11"
-outlet-postgres = "0.7"
+# Not published to crates.io any more: pin a commit.
+outlet-postgres = { git = "https://github.com/doublewordai/outlet-postgres", rev = "<commit sha>" }
 axum = "0.8"
 tokio = { version = "1.0", features = ["full"] }
 tower = "0.5"
