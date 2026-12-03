@@ -13,7 +13,7 @@ authors = ["fergus.finn@doubleword.ai"]
 outlet = "0.11"
 sqlx-pool-router = { git = "https://github.com/doublewordai/sqlx-pool-router", rev = "5b2878607bf4dd40d88fa041628a6a4e33356c81" } # v0.2.0
 tokio = { version = "1.0", features = ["full"] }
-sqlx = { version = "0.8", features = [
+sqlx = { version = "0.9", features = [
   "runtime-tokio-rustls",
   "postgres",
   "json",
