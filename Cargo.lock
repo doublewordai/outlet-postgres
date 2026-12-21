@@ -1604,7 +1604,7 @@ dependencies = [
 [[package]]
 name = "sqlx-pool-router"
 version = "1.0.0"
-source = "git+https://github.com/doublewordai/sqlx-pool-router?rev=277d6b433020981510e2bdd5b8561207865ac85a#277d6b433020981510e2bdd5b8561207865ac85a"
+source = "git+https://github.com/doublewordai/sqlx-pool-router?rev=130a2c43ff5ec80acd7d10ac64e60bc733b38b0a#130a2c43ff5ec80acd7d10ac64e60bc733b38b0a"
 dependencies = [
  "arc-swap",
  "async-stream",
