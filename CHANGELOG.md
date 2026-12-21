@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0](https://github.com/doublewordai/outlet-postgres/compare/v0.8.0...v0.9.0) - 2026-12-21
+
+### Changed
+
+- **Breaking:** upgrade database APIs to SQLx 0.9.1 and require Rust 1.94 or newer ([#96](https://github.com/doublewordai/outlet-postgres/pull/96)).
+- Use the SQLx 0.9-compatible sqlx-pool-router implementation and adapt query builders to owned SQL strings.
+- Source outlet 0.11.1 from its canonical Git repository ([#94](https://github.com/doublewordai/outlet-postgres/pull/94)). This release is distributed through the `v0.9.0` Git tag; its Git-only dependencies prevent publication to crates.io.
+
+### Fixed
+
+- Remove the legacy RSA 0.9 dependency through the SQLx upgrade and update rustls to 0.23.46 and rustls-webpki to 0.103.17, resolving the five reported dependency alerts ([#96](https://github.com/doublewordai/outlet-postgres/pull/96)).
+
 ## [0.8.0](https://github.com/doublewordai/outlet-postgres/compare/v0.7.0...v0.8.0) - 2026-09-16
 
 ### Fixed
