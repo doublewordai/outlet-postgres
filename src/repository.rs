@@ -66,7 +66,7 @@ pub struct RequestFilter {
 }
 
 impl RequestFilter {
-    pub fn build_query(&self) -> QueryBuilder<'_, sqlx::Postgres> {
+    pub fn build_query(&self) -> QueryBuilder<sqlx::Postgres> {
         let mut query = QueryBuilder::new(
             r#"
             SELECT 
@@ -386,6 +386,7 @@ mod tests {
         let filter = RequestFilter::default();
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("ORDER BY r.timestamp ASC"));
@@ -400,6 +401,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE r.correlation_id = $1"));
@@ -413,6 +415,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE r.method = $1"));
@@ -426,6 +429,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE r.uri ILIKE $1"));
@@ -439,6 +443,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE res.status_code = $1"));
@@ -453,6 +458,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE res.status_code >= $1"));
@@ -475,6 +481,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE r.timestamp >= $1"));
@@ -490,6 +497,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE res.duration_ms >= $1"));
@@ -504,6 +512,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("ORDER BY r.timestamp DESC"));
@@ -517,6 +526,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("ORDER BY r.timestamp ASC"));
@@ -531,6 +541,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("LIMIT $1"));
@@ -547,6 +558,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
         assert!(sql.contains("WHERE r.correlation_id = $1"));
@@ -580,6 +592,7 @@ mod tests {
         };
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
 
@@ -605,6 +618,7 @@ mod tests {
         let filter = RequestFilter::default();
         let query = filter.build_query();
         let sql = query.sql();
+        let sql = sql.as_str();
 
         validate_sql(sql).unwrap();
 
