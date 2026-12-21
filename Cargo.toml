@@ -12,7 +12,7 @@ authors = ["fergus.finn@doubleword.ai"]
 
 [dependencies]
 outlet = { git = "https://github.com/doublewordai/outlet", rev = "0c59a798b400b57968214c75304318171326e2f0" } # v0.11.1; not on crates.io after 0.11.1
-sqlx-pool-router = { git = "https://github.com/doublewordai/sqlx-pool-router", rev = "38c5710c5c2e1ac621f252f9b78cd893ec204e45" }
+sqlx-pool-router = { git = "https://github.com/doublewordai/sqlx-pool-router", rev = "277d6b433020981510e2bdd5b8561207865ac85a" }
 tokio = { version = "1.0", features = ["full"] }
 sqlx = { version = "0.9.1", features = [
   "runtime-tokio",
